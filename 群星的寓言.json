@@ -1,0 +1,63 @@
+{
+  "game": "群星的寓言",
+  "source": "https://wiki.biligame.com/sr/「群星的寓言」",
+  "total": 14,
+  "cards": [
+    {
+      "character": "镜流",
+      "image_path": "images/镜流.png"
+    },
+    {
+      "character": "姬子",
+      "image_path": "images/姬子.png"
+    },
+    {
+      "character": "真理医生",
+      "image_path": "images/真理医生.png"
+    },
+    {
+      "character": "丹恒•饮月",
+      "image_path": "images/丹恒•饮月.png"
+    },
+    {
+      "character": "布洛妮娅",
+      "image_path": "images/布洛妮娅.png"
+    },
+    {
+      "character": "黑天鹅",
+      "image_path": "images/黑天鹅.png"
+    },
+    {
+      "character": "银枝",
+      "image_path": "images/银枝.png"
+    },
+    {
+      "character": "托帕&账账",
+      "image_path": "images/托帕&账账.png"
+    },
+    {
+      "character": "花火",
+      "image_path": "images/花火.png"
+    },
+    {
+      "character": "阮•梅",
+      "image_path": "images/阮•梅.png"
+    },
+    {
+      "character": "三月七",
+      "image_path": "images/三月七.png"
+    },
+    {
+      "character": "罗刹",
+      "image_path": "images/罗刹.png"
+    },
+    {
+      "character": "卡芙卡",
+      "image_path": "images/卡芙卡.png"
+    },
+    {
+      "character": "景元",
+      "image_path": "images/景元.png"
+    }
+  ]
+}
